@@ -1,0 +1,16 @@
+# =====================================
+# IDS / IPS - WHITELIST
+# Ces adresses IP ne seront JAMAIS bloquées
+# =====================================
+
+127.0.0.1
+
+# Gateway / Réseau
+192.168.59.1
+
+# IDS RedHat (machine de détection)
+192.168.59.10
+
+# Serveur SIEM / Backend Flask (Windows)
+192.168.59.100
+

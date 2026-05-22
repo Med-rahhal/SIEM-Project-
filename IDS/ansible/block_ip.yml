@@ -1,0 +1,13 @@
+---
+- name: Block malicious IP
+  hosts: ids
+  become: yes
+  vars:
+    ip: "{{ target_ip }}"
+  tasks:
+    - name: Drop IP with iptables
+      ansible.builtin.iptables:
+        chain: INPUT
+        source: "{{ ip }}"
+        jump: DROP
+

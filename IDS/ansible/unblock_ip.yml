@@ -1,0 +1,14 @@
+---
+- name: Unblock IP
+  hosts: ids
+  become: yes
+  vars:
+    ip: "{{ target_ip }}"
+  tasks:
+    - name: Remove DROP rule
+      ansible.builtin.iptables:
+        chain: INPUT
+        source: "{{ ip }}"
+        jump: DROP
+        state: absent
+

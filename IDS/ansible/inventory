@@ -1,0 +1,3 @@
+[ids]
+localhost ansible_connection=local
+

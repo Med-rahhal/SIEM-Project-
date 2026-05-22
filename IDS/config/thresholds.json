@@ -1,0 +1,32 @@
+{
+  "time_window": 10,
+
+  "syn_flood": {
+    "threshold": 50,
+    "severity": "HIGH",
+    "confidence": 0.85,
+    "action": "BLOCK"
+  },
+
+  "udp_flood": {
+    "threshold": 60,
+    "severity": "HIGH",
+    "confidence": 0.80,
+    "action": "BLOCK"
+  },
+
+  "icmp_flood": {
+    "threshold": 40,
+    "severity": "MEDIUM",
+    "confidence": 0.75,
+    "action": "ALERT"
+  },
+
+  "port_scan": {
+    "ports": 20,
+    "severity": "MEDIUM",
+    "confidence": 0.70,
+    "action": "ALERT"
+  }
+}
+
